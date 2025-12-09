@@ -15,7 +15,7 @@ BOT_TOKEN = os.getenv("BOT_TOKEN")
 if not BOT_TOKEN:
     raise ValueError("BOT_TOKEN environment variable is required!")
 
-DB_NAME = "diabetes_bot.db"
+DB_NAME = "/tmp/diabetes_bot.db"
 
 logging.basicConfig(
     format="%(asctime)s - %(name)s - %(levelname)s - %(message)s",
@@ -407,4 +407,5 @@ def main():
 
 
 if __name__ == "__main__":
+
     main()
